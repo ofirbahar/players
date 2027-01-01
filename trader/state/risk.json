@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-01",
+  "paper": true,
+  "results": [
+    {
+      "index": 1,
+      "symbol": "XLF",
+      "side": "sell",
+      "amount": "39.8716 shares",
+      "value_usd": 2188.95,
+      "fingerprint": "aa0465bffd0b6e1d",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 2,
+      "symbol": "SPY",
+      "side": "sell",
+      "amount": "2.8016 shares",
+      "value_usd": 2026.71,
+      "fingerprint": "21a236b6e6fd10c3",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 3,
+      "symbol": "QQQ",
+      "side": "sell",
+      "amount": "0.7877 shares",
+      "value_usd": 521.87,
+      "fingerprint": "120bf336498ea795",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 4,
+      "symbol": "XLK",
+      "side": "sell",
+      "amount": "2.9958 shares",
+      "value_usd": 488.29,
+      "fingerprint": "877a425981dc1252",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 5,
+      "symbol": "EFA",
+      "side": "sell",
+      "amount": "21.9502 shares",
+      "value_usd": 2175.05,
+      "fingerprint": "c1b14522186d6ab2",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 6,
+      "symbol": "IWM",
+      "side": "sell",
+      "amount": "8.0611 shares",
+      "value_usd": 2095.4,
+      "fingerprint": "a524802265bdca31",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 7,
+      "symbol": "EEM",
+      "side": "sell",
+      "amount": "8.1164 shares",
+      "value_usd": 457.93,
+      "fingerprint": "2441e36cf798e430",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    },
+    {
+      "index": 8,
+      "symbol": "XLE",
+      "side": "buy",
+      "amount": "$1,075",
+      "value_usd": 1075.0,
+      "fingerprint": "2c281d9042ad92ab",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": []
+    }
+  ],
+  "pass": 8,
+  "block": 0,
+  "warnings": [],
+  "cash_after": 22012.82,
+  "prices_as_of": "2026-12-31",
+  "checked_at": "2027-01-01T14:11:10",
+  "orders_file": "trader/orders.json"
+}

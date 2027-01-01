@@ -1,0 +1,74 @@
+{
+  "created_by": "trader-rebalance",
+  "created_at": "2027-01-01T14:11:09",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only, sells first. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "prices_as_of": "2026-12-31",
+  "orders": [
+    {
+      "symbol": "XLF",
+      "side": "sell",
+      "qty": "39.8716",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "drifted +4.5 points from its 7.8% target (band 0.50)"
+    },
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": "2.8016",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "drifted +4.2 points from its 3.0% target (band 0.50)"
+    },
+    {
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": "0.7877",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "drifted +1.1 points from its 3.0% target (band 0.50)"
+    },
+    {
+      "symbol": "XLK",
+      "side": "sell",
+      "qty": "2.9958",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "drifted +1.0 points from its 2.9% target (band 0.50)"
+    },
+    {
+      "symbol": "EFA",
+      "side": "sell",
+      "qty": "21.9502",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "drifted +4.5 points from its 1.9% target (band 0.50)"
+    },
+    {
+      "symbol": "IWM",
+      "side": "sell",
+      "qty": "8.0611",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "drifted +4.3 points from its 1.9% target (band 0.50)"
+    },
+    {
+      "symbol": "EEM",
+      "side": "sell",
+      "qty": "8.1164",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "drifted +0.9 points from its 1.9% target (band 0.50)"
+    },
+    {
+      "symbol": "XLE",
+      "side": "buy",
+      "notional": "1075",
+      "type": "market",
+      "time_in_force": "day",
+      "why": "drifted -2.7 points from its 20.0% target (band 0.50)"
+    }
+  ]
+}

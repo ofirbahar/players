@@ -1,0 +1,50 @@
+{
+  "source": "blend_all_scaled",
+  "as_of": "2026-12-31",
+  "weights": [
+    {
+      "ticker": "SPY",
+      "weight": 3.0384
+    },
+    {
+      "ticker": "QQQ",
+      "weight": 2.9819
+    },
+    {
+      "ticker": "IWM",
+      "weight": 1.9252
+    },
+    {
+      "ticker": "EFA",
+      "weight": 1.9448
+    },
+    {
+      "ticker": "EEM",
+      "weight": 1.8936
+    },
+    {
+      "ticker": "TLT",
+      "weight": 0.7812
+    },
+    {
+      "ticker": "IEF",
+      "weight": 0.7812
+    },
+    {
+      "ticker": "XLE",
+      "weight": 20.038
+    },
+    {
+      "ticker": "XLK",
+      "weight": 2.9398
+    },
+    {
+      "ticker": "XLF",
+      "weight": 7.752
+    },
+    {
+      "ticker": "XLV",
+      "weight": 10.5469
+    }
+  ]
+}
